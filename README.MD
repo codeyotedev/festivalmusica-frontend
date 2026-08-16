@@ -110,6 +110,7 @@ festivalmusica/
 │   └── scss/
 │
 ├── video/
+│
 ├── gulpfile.js
 ├── index.html
 ├── package.json
@@ -117,6 +118,26 @@ festivalmusica/
 ├── .gitignore
 └── README.md
 ```
+
+src/
+
+Contiene los archivos fuente utilizados durante el desarrollo:
+
+Archivos SCSS.
+Archivos JavaScript.
+Imágenes originales.
+
+build/
+
+Contiene los archivos procesados y generados por las tareas de Gulp:
+
+CSS compilado.
+JavaScript procesado/minificado.
+Imágenes optimizadas.
+
+video/
+
+Contiene los recursos de vídeo utilizados por el sitio.
 
 ## 🎯 Objetivos de aprendizaje
 
