@@ -6,7 +6,7 @@ El proyecto representa la página web de un festival de música e incluye inform
 
 ## 🚀 Demo
 
-Disponible próximamente mediante GitHub Pages.
+[Disponible en GitHub Pages.](https://cristhianychr.github.io/festivalmusica-frontend/)
 
 ## 📸 Vista previa
 
