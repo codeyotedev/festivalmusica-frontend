@@ -6,7 +6,7 @@ El proyecto representa la página web de un festival de música e incluye inform
 
 ## 🚀 Demo
 
-[Disponible en GitHub Pages.](https://cristhianychr.github.io/festivalmusica-frontend/)
+[Disponible en GitHub Pages.](https://codeyotedev.github.io/festivalmusica-frontend/)
 
 ## 📸 Vista previa
 
@@ -73,7 +73,7 @@ El proyecto utiliza Gulp para automatizar diferentes tareas del flujo de desarro
 Clona el repositorio:
 
 ```bash
-git clone https://github.com/cristhianychr/festivalmusica-frontend.git
+git clone https://github.com/codeyotedev/festivalmusica-frontend.git
 ```
 
 Ingresa al proyecto:
